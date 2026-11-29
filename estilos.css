@@ -1,0 +1,319 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #29231e;
+  background: white;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1, h2, h3 {
+  line-height: 1.3;
+}
+
+h2, h3 {
+  color: #603b1f;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+a {
+  color: #784016;
+}
+
+a:focus-visible {
+  outline: 3px solid #16647a;
+  outline-offset: 5px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px 5%;
+  background: #efdbb7;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #603b1f;
+  font-size: 23px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.marca img {
+  width: 100px;
+  border-radius: 8px;
+}
+
+.encabezado nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.encabezado nav a {
+  padding: 8px 12px;
+  border-radius: 5px;
+  color: #492c19;
+  text-decoration: none;
+}
+
+.encabezado nav a:hover {
+  background: white;
+}
+
+.presentacion {
+  padding: 90px 0;
+  background: linear-gradient(#20170db3, #20170db3), url('imagenes/jardin.png') center / cover;
+  color: white;
+  text-align: center;
+}
+
+.presentacion h1 {
+  max-width: 750px;
+  margin: 15px auto;
+  font-size: 44px;
+}
+
+.presentacion p {
+  max-width: 650px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.etiqueta {
+  font-weight: bold;
+}
+
+.boton {
+  display: inline-block;
+  padding: 12px 20px;
+  margin-top: 12px;
+  border-radius: 6px;
+  background: #ff8208;
+  color: #29231e;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background: #ed7400;
+}
+
+.seccion {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.fondo-claro {
+  background: #f8f3ec;
+}
+
+.galeria, .datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #e2d2bf;
+  border-radius: 8px;
+  background: white;
+}
+
+.galeria img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 20px;
+}
+
+figcaption h3 {
+  margin-top: 0;
+}
+
+figcaption p {
+  margin-bottom: 0;
+}
+
+.evento {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 35px;
+}
+
+.evento img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.tarjeta {
+  padding: 25px;
+  border: 1px solid #e2d2bf;
+  border-top: 4px solid #ff8208;
+  border-radius: 8px;
+  background: white;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+}
+
+.horarios div {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0;
+}
+
+address {
+  font-style: normal;
+}
+
+.nota {
+  font-size: 14px;
+  color: #60564c;
+}
+
+.alojamiento {
+  margin-top: 30px;
+  padding: 20px 25px;
+  border-left: 4px solid #ff8208;
+  background: #efdbb7;
+}
+
+.alojamiento h3 {
+  margin-top: 0;
+}
+
+.pie-pagina {
+  padding-top: 35px;
+  background: #603b1f;
+  color: white;
+}
+
+.contenido-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding-bottom: 25px;
+}
+
+.pie-pagina h2 {
+  color: white;
+  font-size: 23px;
+}
+
+.pie-pagina nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pie-pagina a {
+  color: white;
+}
+
+.nota-footer {
+  margin: 0;
+  padding: 18px 5%;
+  border-top: 1px solid #987355;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .encabezado, .marca {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .encabezado nav {
+    justify-content: center;
+  }
+
+  .encabezado nav a {
+    padding: 8px;
+  }
+
+  .presentacion {
+    padding: 55px 0;
+  }
+
+  .presentacion h1 {
+    font-size: 32px;
+  }
+
+  .galeria, .datos, .evento {
+    grid-template-columns: 1fr;
+  }
+
+  .galeria img {
+    height: 260px;
+  }
+
+  .contenido-footer {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Especialidades del café */
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.tarjetas .tarjeta {
+  flex: 1 1 250px;
+}
