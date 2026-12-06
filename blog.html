@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Historias, gastronomía y espacios naturales de Café Della Bogada, restaurante familiar en Tatumbla.">
+  <meta name="theme-color" content="#f8f4eb">
+  <title>Blog | Café Della Bogada</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="encabezado" id="arriba">
+    <div class="contenedor barra-navegacion">
+      <a class="marca" href="index.html" aria-label="Café Della Bogada, ir a Inicio">
+        <img class="logo-cafe" src="imagenes/logo.png" alt="Logo de Café Della Bogada" width="64" height="64">
+        <span class="marca-sello" aria-hidden="true">DB</span>
+        <span class="marca-texto"><strong>Café Della Bogada</strong><small>Restaurante &amp; café · Tatumbla</small></span>
+      </a>
+      <button class="menu-boton" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Acerca de nosotros</a>
+        <a href="menu.html">Nuestro menú</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="contacto.html">Contáctenos</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="faq.html">Preguntas frecuentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="nosotros-hero" aria-labelledby="titulo-blog">
+      <div class="contenedor nosotros-hero-grid">
+        <div class="nosotros-hero-copy aparecer">
+          <p class="etiqueta"><span class="linea-corta"></span> HISTORIAS Y SABORES</p>
+          <h1 id="titulo-blog">Entre café, familia e <em>historias.</em></h1>
+          <p>Un espacio para descubrir cómo nació Café Della Bogada, qué inspira su propuesta gastronómica y por qué un entorno natural puede hacer especial cada visita.</p>
+          <div class="acciones">
+            <a class="boton boton-oscuro" href="#articulos">Leer artículos <span aria-hidden="true">↓</span></a>
+            <a class="enlace-linea enlace-cafe" href="nosotros.html">Conoce nuestra historia ↗</a>
+          </div>
+          <div class="mini-ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Blog</span></div>
+        </div>
+        <div class="nosotros-hero-imagen aparecer">
+          <img src="imagenes/cafe-detalles.jpg" alt="Detalles del interior y la decoración de Café Della Bogada" width="524" height="393" fetchpriority="high">
+          <span class="placa-imagen">CONOCE MÁS DEL CAFÉ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="articulos" aria-labelledby="titulo-articulos">
+      <div class="contenedor">
+        <div class="seccion-encabezado aparecer">
+          <div>
+            <p class="etiqueta">DESDE NUESTRO RINCÓN EN TATUMBLA</p>
+            <h2 id="titulo-articulos">Historias para leer <em>con calma.</em></h2>
+          </div>
+          <p>Artículos informativos preparados a partir de la documentación del proyecto de Café Della Bogada.</p>
+        </div>
+        <div class="tarjetas galeria">
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-fachada.jpg" alt="Fachada del restaurante y cafetería rodeada de jardines" width="524" height="393" loading="lazy">
+              <span class="tarjeta-numero">01</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="etiqueta">NUESTRA HISTORIA</p>
+              <h3>Un emprendimiento familiar que comenzó en 2021</h3>
+              <p>Conoce los primeros pasos del proyecto y la idea de crear un espacio de cercanía.</p>
+              <a class="enlace-linea enlace-cafe" href="#historia">Leer artículo ↗</a>
+            </div>
+          </article>
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-preparacion.jpg" alt="Área de preparación de alimentos y bebidas del establecimiento" width="524" height="393" loading="lazy">
+              <span class="tarjeta-numero">02</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="etiqueta">GASTRONOMÍA</p>
+              <h3>Café, platillos caseros y pequeños momentos</h3>
+              <p>Una mirada a los sabores y productos que forman parte de la identidad del café.</p>
+              <a class="enlace-linea enlace-cafe" href="#sabores">Leer artículo ↗</a>
+            </div>
+          </article>
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-jardin-2.jpg" alt="Jardines del café con caminos y vegetación en Tatumbla" width="628" height="471" loading="lazy">
+              <span class="tarjeta-numero">03</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="etiqueta">NUESTROS ESPACIOS</p>
+              <h3>La tranquilidad de un café entre jardines</h3>
+              <p>Descubre qué hace especial la ubicación y el ambiente familiar del establecimiento.</p>
+              <a class="enlace-linea enlace-cafe" href="#jardines">Leer artículo ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-claro relato" id="historia" aria-labelledby="titulo-historia">
+      <div class="contenedor relato-grid">
+        <div class="relato-intro aparecer">
+          <p class="etiqueta">ARTÍCULO 01 · HISTORIA</p>
+          <h2 id="titulo-historia">Un sueño que comenzó <em>en familia.</em></h2>
+          <img src="imagenes/cafe-terraza.jpg" alt="Interior del café con mesas y espacios para visitantes" width="510" height="383" loading="lazy">
+        </div>
+        <div class="relato-texto aparecer">
+          <p>En 2021, durante la pandemia de COVID-19, Gina Almendares decidió emprender. De esa iniciativa nació Café Della Bogada, cuyo nombre hace referencia a su profesión de abogada.</p>
+          <p>El establecimiento se ubicó en Linaca, Tatumbla, en un entorno rodeado de naturaleza que ofrecía una alternativa para quienes querían disfrutar de una salida fuera de la ciudad.</p>
+          <p>Desde sus comienzos, la participación de la familia ha sido parte importante del negocio. Esa atención cercana es uno de los rasgos que distinguen la experiencia que desea ofrecer a sus visitantes.</p>
+          <a class="enlace-linea enlace-cafe" href="nosotros.html">Conoce nuestra historia completa ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion relato" id="sabores" aria-labelledby="titulo-sabores-blog">
+      <div class="contenedor relato-grid">
+        <div class="relato-intro aparecer">
+          <p class="etiqueta">ARTÍCULO 02 · SABORES</p>
+          <h2 id="titulo-sabores-blog">Lo especial de un sabor <em>casero.</em></h2>
+          <img src="imagenes/cafe-preparacion.jpg" alt="Espacio de preparación de alimentos en Café Della Bogada" width="524" height="393" loading="lazy">
+        </div>
+        <div class="relato-texto aparecer">
+          <p>La propuesta de Café Della Bogada combina café, platillos con esencia casera y un ambiente agradable. Su misión destaca el buen servicio, la frescura de los ingredientes y la búsqueda constante de una experiencia diferente.</p>
+          <p>Entre los productos mencionados en la documentación del café destacan bebidas como capuchino y latte, así como postres caseros, entre ellos pastel de chocolate y galletas de avena.</p>
+          <p>La idea no es solamente ofrecer comida y bebida, sino crear momentos para compartir con familiares y amigos. La disponibilidad de cada producto puede variar, por lo que conviene consultar las publicaciones actualizadas del establecimiento.</p>
+          <a class="enlace-linea enlace-cafe" href="https://www.instagram.com/cafedellabogada/" target="_blank" rel="noopener noreferrer">Consultar publicaciones del café ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-claro relato" id="jardines" aria-labelledby="titulo-jardines">
+      <div class="contenedor relato-grid">
+        <div class="relato-intro aparecer">
+          <p class="etiqueta">ARTÍCULO 03 · AMBIENTE</p>
+          <h2 id="titulo-jardines">Un lugar para desconectarse <em>de la rutina.</em></h2>
+          <img src="imagenes/cafe-rincon.jpg" alt="Rincón de descanso del café con mesas, hamacas y detalles de color" width="515" height="386" loading="lazy">
+        </div>
+        <div class="relato-texto aparecer">
+          <p>Linaca, en el municipio de Tatumbla, ofrece un entorno distinto al movimiento cotidiano de la ciudad. Café Della Bogada aprovecha ese ambiente natural para recibir a sus visitantes en espacios abiertos y acogedores.</p>
+          <p>Las terrazas, jardines y rincones del establecimiento invitan a sentarse, conversar y disfrutar del paisaje. Es parte de la experiencia que acompaña a los platillos y bebidas.</p>
+          <p>Ya sea para una charla tranquila, una visita familiar o un momento entre amigos, el café busca ofrecer un ambiente cómodo y cercano.</p>
+          <a class="enlace-linea enlace-cafe" href="https://goo.gl/maps/BBqVpZQbgb8AHBYp7" target="_blank" rel="noopener noreferrer">Ver ubicación ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visita visita-simple" aria-labelledby="titulo-blog-visita">
+      <div class="contenedor datos">
+        <div class="visita-copy aparecer">
+          <p class="etiqueta etiqueta-claro">LAS HISTORIAS SE VIVEN MEJOR</p>
+          <h2 id="titulo-blog-visita">Ven a conocer nuestro <em>rincón en Tatumbla.</em></h2>
+          <p>Descubre el ambiente familiar, la naturaleza y los sabores que forman parte de Café Della Bogada.</p>
+          <div class="acciones">
+            <a class="boton boton-crema" href="https://goo.gl/maps/BBqVpZQbgb8AHBYp7" target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
+            <a class="enlace-linea enlace-blanco" href="eventos.html">Explorar eventos ↗</a>
+          </div>
+        </div>
+        <div class="visita-foto aparecer">
+          <img src="imagenes/cafe-vista.jpg" alt="Vista de la vegetación y el paisaje montañoso que rodea al café" width="520" height="390" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor contenido-footer">
+      <div><a class="footer-marca" href="index.html">Café Della Bogada<span>Restaurante &amp; café</span></a><p>Un rincón familiar rodeado de naturaleza en Linaca, Tatumbla, Honduras.</p></div>
+      <div><h2>Explorar</h2><a href="index.html">Inicio</a><a href="nosotros.html">Acerca de nosotros</a></div>
+      <div><h2>Encuéntranos</h2><a href="https://www.instagram.com/cafedellabogada/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="tel:+50499111190">+504 9911-1190</a><span>Linaca, Tatumbla</span></div>
+    </div>
+    <div class="contenedor nota-footer"><span>© <span data-anio>2026</span> Café Della Bogada</span><span>Sitio informativo · Proyecto académico</span><a href="#arriba">Volver arriba ↑</a></div>
+  </footer>
+</body>
+</html>

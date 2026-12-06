@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Información sobre celebraciones, reuniones y novedades de Café Della Bogada en Linaca, Tatumbla.">
+  <meta name="theme-color" content="#f8f4eb">
+  <title>Eventos | Café Della Bogada</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="encabezado" id="arriba">
+    <div class="contenedor barra-navegacion">
+      <a class="marca" href="index.html" aria-label="Café Della Bogada, ir a Inicio">
+        <img class="logo-cafe" src="imagenes/logo.png" alt="Logo de Café Della Bogada" width="64" height="64">
+        <span class="marca-sello" aria-hidden="true">DB</span>
+        <span class="marca-texto"><strong>Café Della Bogada</strong><small>Restaurante &amp; café · Tatumbla</small></span>
+      </a>
+      <button class="menu-boton" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Acerca de nosotros</a>
+        <a href="menu.html">Nuestro menú</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="blog.html">Blog</a>
+        <a href="eventos.html" aria-current="page">Eventos</a>
+        <a href="contacto.html">Contáctenos</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="faq.html">Preguntas frecuentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="nosotros-hero" aria-labelledby="titulo-eventos">
+      <div class="contenedor nosotros-hero-grid">
+        <div class="nosotros-hero-copy aparecer">
+          <p class="etiqueta"><span class="linea-corta"></span> MOMENTOS PARA COMPARTIR</p>
+          <h1 id="titulo-eventos">Cada encuentro merece un <em>lugar especial.</em></h1>
+          <p>En Café Della Bogada nos encanta ser parte de las reuniones familiares y los momentos que merecen recordarse. Conoce las celebraciones mencionadas en nuestras publicaciones y consulta las novedades del café.</p>
+          <div class="acciones">
+            <a class="boton boton-oscuro" href="#celebraciones">Explorar celebraciones <span aria-hidden="true">↓</span></a>
+            <a class="enlace-linea enlace-cafe" href="tel:+50499111190">Consultar por teléfono ↗</a>
+          </div>
+          <div class="mini-ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Eventos</span></div>
+        </div>
+        <div class="nosotros-hero-imagen aparecer">
+          <img src="imagenes/cafe-terraza.jpg" alt="Terraza de Café Della Bogada con mesas y decoración para compartir en grupo" width="510" height="383" fetchpriority="high">
+          <span class="placa-imagen">UN ESPACIO PARA REUNIRNOS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="celebraciones" aria-labelledby="titulo-celebraciones">
+      <div class="contenedor">
+        <div class="seccion-encabezado aparecer">
+          <div>
+            <p class="etiqueta">CELEBRACIONES EN EL CAFÉ</p>
+            <h2 id="titulo-celebraciones">Encuentros para <em>recordar.</em></h2>
+          </div>
+          <p>Estas son algunas de las ocasiones mencionadas en las publicaciones del establecimiento. Las fechas y condiciones deben consultarse directamente.</p>
+        </div>
+        <div class="tarjetas galeria">
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-fachada.jpg" alt="Fachada y mesas del café rodeadas de jardines" width="524" height="393" loading="lazy">
+              <span class="tarjeta-numero">01</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <h3>Reuniones familiares</h3>
+              <p>Un ambiente acogedor para compartir conversaciones, café y comida con las personas que más queremos.</p>
+            </div>
+          </article>
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-interior.jpg" alt="Área de mesas de Café Della Bogada con vista hacia el paisaje" width="513" height="385" loading="lazy">
+              <span class="tarjeta-numero">02</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <h3>Cenas y celebraciones navideñas</h3>
+              <p>Las publicaciones del café han difundido opciones para reuniones y cenas de temporada. Consulta si hay actividades programadas.</p>
+            </div>
+          </article>
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/cafe-rincon.jpg" alt="Espacio cubierto del café con mesas, hamacas y decoración de colores" width="515" height="386" loading="lazy">
+              <span class="tarjeta-numero">03</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <h3>Encuentros de amigo secreto</h3>
+              <p>Entre las ideas para compartir en temporada se mencionan los encuentros de amigo secreto y las reuniones entre amigos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-claro" aria-labelledby="titulo-agenda">
+      <div class="contenedor">
+        <div class="seccion-encabezado aparecer">
+          <div>
+            <p class="etiqueta">AGENDA Y NOVEDADES</p>
+            <h2 id="titulo-agenda">Entérate de las <em>próximas actividades.</em></h2>
+          </div>
+          <p>Las fechas, horas y detalles de nuevos eventos se comunicarán según las publicaciones y la disponibilidad del café.</p>
+        </div>
+        <div class="eventos-grid">
+          <article class="evento aparecer">
+            <img src="imagenes/cafe-jardin-2.jpg" alt="Jardín del establecimiento con senderos y banderas entre árboles" width="628" height="471" loading="lazy">
+            <div class="evento-contenido">
+              <span>INFORMACIÓN DE EVENTOS</span>
+              <h3>Fechas y horarios</h3>
+              <p>No contamos con un calendario público de eventos con fechas confirmadas en la documentación disponible.</p>
+              <p><strong>Lugar:</strong> Café Della Bogada, Linaca, Tatumbla, Francisco Morazán.</p>
+              <p><strong>Fecha y hora:</strong> Consulta directamente antes de planificar tu visita.</p>
+            </div>
+          </article>
+          <article class="evento aparecer">
+            <img src="imagenes/cafe-vista.jpg" alt="Vista natural y montañosa desde los alrededores del café" width="520" height="390" loading="lazy">
+            <div class="evento-contenido">
+              <span>PUBLICACIONES DEL ESTABLECIMIENTO</span>
+              <h3>Las novedades, en un solo lugar</h3>
+              <p>Revisa las publicaciones en Instagram para enterarte de celebraciones, anuncios y posibles eventos.</p>
+              <a class="enlace-linea enlace-cafe" href="https://www.instagram.com/cafedellabogada/" target="_blank" rel="noopener noreferrer">Visitar Instagram ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visita visita-simple" aria-labelledby="titulo-contactar">
+      <div class="contenedor datos">
+        <div class="visita-copy aparecer">
+          <p class="etiqueta etiqueta-claro">¿TIENES UNA CELEBRACIÓN EN MENTE?</p>
+          <h2 id="titulo-contactar">Conversemos sobre tu <em>próximo encuentro.</em></h2>
+          <p>Si buscas información sobre reuniones o disponibilidad, comunícate con el café. Esta página es informativa y no procesa reservas.</p>
+          <div class="acciones">
+            <a class="boton boton-crema" href="tel:+50499111190">Llamar al +504 9911-1190 ↗</a>
+            <a class="enlace-linea enlace-blanco" href="https://goo.gl/maps/BBqVpZQbgb8AHBYp7" target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
+          </div>
+        </div>
+        <div class="visita-foto aparecer">
+          <img src="imagenes/cafe-jardin-1.jpg" alt="Área al aire libre del Café Della Bogada rodeada de naturaleza" width="521" height="391" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor contenido-footer">
+      <div><a class="footer-marca" href="index.html">Café Della Bogada<span>Restaurante &amp; café</span></a><p>Un rincón familiar rodeado de naturaleza en Linaca, Tatumbla, Honduras.</p></div>
+      <div><h2>Explorar</h2><a href="index.html">Inicio</a><a href="nosotros.html">Acerca de nosotros</a></div>
+      <div><h2>Encuéntranos</h2><a href="https://www.instagram.com/cafedellabogada/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="tel:+50499111190">+504 9911-1190</a><span>Linaca, Tatumbla</span></div>
+    </div>
+    <div class="contenedor nota-footer"><span>© <span data-anio>2026</span> Café Della Bogada</span><span>Sitio informativo · Proyecto académico</span><a href="#arriba">Volver arriba ↑</a></div>
+  </footer>
+</body>
+</html>
