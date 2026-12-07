@@ -1883,7 +1883,7 @@ h2 em, h1 em {
   }
 }
 
-/* 15. MENÚ PRINCIPAL CON LAS 10 PÁGINAS VISIBLES */
+/* 15. MENÚ PRINCIPAL CON LAS 11 PÁGINAS VISIBLES */
 /* Inicio y Acerca de nosotros están disponibles; las demás se irán activando. */
 
 .barra-navegacion {
@@ -1897,7 +1897,7 @@ h2 em, h1 em {
 .encabezado .menu {
   flex: 1;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   align-items: center;
   gap: 6px 8px;
 }
