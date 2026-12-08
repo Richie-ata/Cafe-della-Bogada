@@ -333,22 +333,7 @@ address {
 
 /* ESTILOS ADICIONALES: INICIO Y ACERCA DE NOSOTROS */
 
-/* 07. VARIABLES DE ESTILO PARA LAS DOS PÁGINAS */
-
-:root {
-  --fondo: #ffffff;
-  --blanco: #ffffff;
-  --tinta: #29231e;
-  --cafe: #603b1f;
-  --cafe-oscuro: #603b1f;
-  --cafe-claro: #ba681c;
-  --verde: #536445;
-  --crema: #efdbb7;
-  --linea: #e2d2bf;
-  --texto-suave: #60564c;
-  --ancho: 1100px;
-  --sombra: 0 20px 55px rgba(48, 34, 24, .12);
-}
+/* 07. VARIABLES DE ESTILO */
 
 :root {
   --fondo: #f8f4ec;
@@ -2031,6 +2016,18 @@ h2 em, h1 em {
   font-size: 0.92rem;
 }
 
+.tarjetas.galeria .tarjeta-imagen img {
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tarjetas.galeria .tarjeta[data-categoria="especiales"] img[src*="logo.png"] {
+  object-fit: contain;
+  background: #fffaf3;
+  padding: 18px;
+}
+
 .lightbox-fondo {
   position: fixed;
   inset: 0;
@@ -2061,7 +2058,8 @@ h2 em, h1 em {
 
 .lightbox-panel img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   max-height: 62vh;
   margin: 0 auto;
   object-fit: contain;
