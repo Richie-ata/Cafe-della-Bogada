@@ -1887,57 +1887,49 @@ h2 em, h1 em {
 /* Inicio y Acerca de nosotros están disponibles; las demás se irán activando. */
 
 .barra-navegacion {
-  min-height: 120px;
+  min-height: 82px;
   height: auto;
-  gap: 18px;
-  padding-top: 12px;
-  padding-bottom: 12px;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
 .encabezado .menu {
   flex: 1;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
-  gap: 6px 8px;
+  gap: 4px 6px;
 }
 
 .encabezado .menu > a,
 .encabezado .menu > .menu-inactivo {
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: 6px 7px;
-  text-align: center;
-  font-size: .79rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
   line-height: 1.2;
-  white-space: normal;
+  white-space: nowrap;
 }
 
 .encabezado .menu > a {
   color: #492c19;
   text-decoration: none;
-  border-bottom: 2px solid transparent;
+  border-bottom: 0;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-.encabezado .menu > a:hover,
+.encabezado .menu > a:hover {
+  background: rgba(255, 250, 243, 0.7);
+  color: #603b1f;
+}
+
 .encabezado .menu > a[aria-current="page"] {
-  background: #fffaf3;
-  border-bottom-color: #986842;
-}
-
-.encabezado .menu > .menu-inactivo {
-  color: #795f4b;
-  cursor: default;
-}
-
-.menu-inactivo small {
-  margin-top: 3px;
-  color: #987b62;
-  font-size: .62rem;
-  font-weight: 400;
+  background: #603b1f;
+  color: #ffffff;
 }
 
 /* En pantallas medianas, el menú completo pasa a la opción móvil. */
