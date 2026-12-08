@@ -130,6 +130,51 @@
 
         </div>
 
+        <section class="contacto-formulario" aria-labelledby="titulo-formulario">
+          <h2 id="titulo-formulario">Escríbenos</h2>
+          <p>Prepara tu consulta para <a href="mailto:cafedellabogada@yahoo.com">cafedellabogada@yahoo.com</a>. Después de revisarla, podrás enviarla desde tu aplicación de correo.</p>
+          <form id="formulario-contacto" action="mailto:cafedellabogada@yahoo.com" method="post" enctype="text/plain">
+            <p>Todos los campos son obligatorios.</p>
+            <div class="formulario-campos">
+              <div class="campo-formulario">
+                <label for="nombre-contacto">Nombre</label>
+                <input id="nombre-contacto" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="error-nombre">
+                <span id="error-nombre" class="error-campo"></span>
+              </div>
+              <div class="campo-formulario">
+                <label for="correo-contacto">Tu correo electrónico</label>
+                <input id="correo-contacto" name="correo" type="email" autocomplete="email" required maxlength="150" aria-describedby="error-correo">
+                <span id="error-correo" class="error-campo"></span>
+              </div>
+              <div class="campo-formulario campo-completo">
+                <label for="asunto-contacto">Asunto</label>
+                <select id="asunto-contacto" name="asunto" required aria-describedby="error-asunto">
+                  <option value="">Selecciona un asunto</option>
+                  <option>Información general</option>
+                  <option>Reservaciones y eventos</option>
+                  <option>Menú y disponibilidad</option>
+                  <option>Comentarios y sugerencias</option>
+                </select>
+                <span id="error-asunto" class="error-campo"></span>
+              </div>
+              <div class="campo-formulario campo-completo">
+                <label for="mensaje-contacto">Mensaje</label>
+                <textarea id="mensaje-contacto" name="mensaje" rows="6" required minlength="20" maxlength="2000" aria-describedby="ayuda-mensaje error-mensaje"></textarea>
+                <small id="ayuda-mensaje">Escribe entre 20 y 2000 caracteres.</small>
+                <span id="error-mensaje" class="error-campo"></span>
+              </div>
+            </div>
+            <button class="boton boton-oscuro" id="preparar-contacto" type="submit" disabled>Preparar mensaje</button>
+            <noscript><p>Activa JavaScript para validar y preparar tu consulta, o utiliza el enlace al correo que aparece arriba.</p></noscript>
+            <p id="estado-contacto" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div id="resultado-contacto" class="resultado-contacto" hidden>
+              <p>Revisa el mensaje antes de enviarlo. El envío se completa desde tu aplicación de correo.</p>
+              <a id="abrir-correo" class="boton boton-oscuro">Abrir mi correo para enviar</a>
+              <a id="descargar-consulta" class="enlace-linea enlace-cafe" download="consulta-cafe-della-bogada.txt">Descargar una copia</a>
+            </div>
+          </form>
+        </section>
+
         <div class="contacto-mensaje aparecer">
           <div>
             <p class="etiqueta">TE ESPERAMOS</p>
