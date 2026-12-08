@@ -51,4 +51,59 @@
     elementos.forEach(elemento => observador.observe(elemento));
     document.body.classList.add('js-animacion');
   }
+
+//galeria
+  const gridGaleria = document.getElementById('grid-galeria');
+  const botonesFiltro = document.querySelectorAll('.galeria-filtro-btn');
+  const tarjetasGaleria = document.querySelectorAll('#grid-galeria .tarjeta');
+
+  if (gridGaleria && botonesFiltro.length && tarjetasGaleria.length) {
+    botonesFiltro.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filtro = btn.dataset.filtro;
+        botonesFiltro.forEach(b => b.classList.remove('activo'));
+        btn.classList.add('activo');
+
+        tarjetasGaleria.forEach(tarjeta => {
+          const mostrar = filtro === 'todas' || tarjeta.dataset.categoria === filtro;
+          tarjeta.style.display = mostrar ? '' : 'none';
+        });
+      });
+    });
+  }
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxTitulo = document.getElementById('lightbox-titulo');
+  const lightboxDesc = document.getElementById('lightbox-desc');
+  const btnCerrarLightbox = document.getElementById('lightbox-cerrar');
+  const tarjetasBtn = document.querySelectorAll('.galeria-card-btn');
+
+  if (lightbox && lightboxImg && lightboxTitulo && lightboxDesc && btnCerrarLightbox && tarjetasBtn.length) {
+    const abrirLightbox = (btn) => {
+      lightboxImg.src = btn.dataset.src;
+      lightboxImg.alt = btn.dataset.titulo;
+      lightboxTitulo.textContent = btn.dataset.titulo;
+      lightboxDesc.textContent = btn.dataset.desc;
+      lightbox.classList.add('abierto');
+    };
+
+    const cerrarLightbox = () => {
+      lightbox.classList.remove('abierto');
+      lightboxImg.src = '';
+    };
+
+    tarjetasBtn.forEach(btn => {
+      btn.addEventListener('click', () => abrirLightbox(btn));
+    });
+
+    btnCerrarLightbox.addEventListener('click', cerrarLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) cerrarLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('abierto')) cerrarLightbox();
+    });
+  }
+  
 })();
